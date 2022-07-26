@@ -1,6 +1,3 @@
-## FREQUENTLY ASK QUESTIONS (FAQs):​
-
-
 ### 1. Why is it that we can't download this app in play store and how do we know it's safe?
 
 <details>
