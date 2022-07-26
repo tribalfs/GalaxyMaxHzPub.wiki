@@ -95,16 +95,16 @@
 > ~~Caution!! It's highly discourage to use this tweak on OneUI4.*. CQHD causes display to shrink after reboot or long sleep that causes difficulty on entering the lockscreen~~.
 > Starting v8.0.0, CQHD+ will not be provided anymore in the backend due to some undesirable experience reported by some users.
 
-###13. I enabled Power Saving Mode on Screen-off and the Always on Display (AOD) stopped working?
+### 13. I enabled Power Saving Mode on Screen-off and the Always on Display (AOD) stopped working?
 
 > Disable "Turn-off Always on Display" option in your device's Power Saving Mode settings.
 > Note: You can use this setting to confirm that PSM on Screen Off is working. AOD turn off after 6-10 seconds.
 
 ### 14. Refresh Rate is stuck after a long idle while using Adaptive Mod
 
-In rare cases, GMH background process is being destroyed by the system. To avoid this, grant allow background activities or ignore battery optimization to GMH. If you are using Priority Mode in Game Launcher, adding GMH to the excluded list is required.
+> In rare cases, GMH background process is being destroyed by the system. To avoid this, grant allow background activities or ignore battery optimization  to GMH. If you are using Priority Mode in Game Launcher, adding GMH to the excluded list is required.
 
-If the issue still persists, GMH might be crashing on your device. If this is the case, please provide us the crashlog (refer to Questions and Bug Reports section below on how)
+> If the issue still persists, GMH might be crashing on your device. If this is the case, please provide us the crashlog (refer to Questions and Bug Reports section on how)
 
 ### 15. How to check if power saving mode and auto disable sync working on screen off?
 
@@ -124,7 +124,7 @@ If the issue still persists, GMH might be crashing on your device. If this is th
 > 
 > `adb shell settings global get low_power`
 
-> The output should be _1_.
+> The output should be `1`.
 
 ### 16. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)? Can I assign different refresh rate or refresh rate mode on per-app basis?
 
@@ -159,15 +159,15 @@ If the issue still persists, GMH might be crashing on your device. If this is th
 > ~~That's it. Repeat the same procedures for a different app or set of apps that you want to apply different GMH configurations.~~
 
 
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-002948_tasker-jpg.5596341" width=20% height=20%>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-002953_tasker-jpg.5596343" width=20% height=20%>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-003032_tasker-jpg.5596345" width=20% height=20%>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195737_tasker-jpg.5519497" width=20% height=20%>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195715_tasker-jpg.5519499" width=20% height=20%>
+<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-002948_tasker-jpg.5596341" width=200 height=140>
+<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-002953_tasker-jpg.5596343" width=200 height=140>
+<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-003032_tasker-jpg.5596345" width=200 height=140>
+<img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195737_tasker-jpg.5519497" width=200 height=140>
+<img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195715_tasker-jpg.5519499" width=200 height=140>
 
 ### 17. If I uninstall the app, will it restore the phone to its stock settings
 
-> Yes, just set the max hz and min hz back to the default values and disable all screen off mods before uninstalling.
+> Yes, just set the max hz and min hz back to the default values and disable all screen off mods before uninstalling. 
 
 ### 18. I have a rooted device and modified the device model number, will it work?
 
