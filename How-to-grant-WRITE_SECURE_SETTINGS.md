@@ -1,5 +1,5 @@
 
-### Note: This is NOT the same as rooting.
+### Note:  This is NOT rooting. This will not void the device warranty.
 
 ---
 ### TLDR: Execute `adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
