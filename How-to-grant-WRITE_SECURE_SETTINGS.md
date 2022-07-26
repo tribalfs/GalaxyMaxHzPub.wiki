@@ -14,7 +14,7 @@ ADB Procedures using a PC:
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=5lFPUqMC-Bc" target="_blank"><img src="http://img.youtube.com/vi/5lFPUqMC-Bc/0.jpg" 
 alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
-### 1. Enable developer mode in phone's settings
+#### 1. Enable developer mode in phone's settings
 
 <details>
  <summary>More</summary>
