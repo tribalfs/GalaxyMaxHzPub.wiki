@@ -1,12 +1,11 @@
-# Galaxy Max Hz
 
-How to grant WRITE_SECURE_SETTINGS to Galaxy MaxHz using ADB.
+# How to grant WRITE_SECURE_SETTINGS to Galaxy MaxHz using ADB.
 
 ----------------------
 ### TLDR
 
  * Run `adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
- * 
+ 
 ----------------------
 [VIDEO GUIDE](https://youtu.be/5lFPUqMC-Bc)
 ----------------------
