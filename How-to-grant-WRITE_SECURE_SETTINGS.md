@@ -1,6 +1,4 @@
 
-# How to grant WRITE_SECURE_SETTINGS to Galaxy MaxHz using ADB. 
-
 ### Note: This is NOT the same as rooting.
 
 ---
