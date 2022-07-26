@@ -19,13 +19,13 @@ Procedures to grant Galaxy Max Hz the WRITE_SECURE_SETTINGS permission using ADB
 
  * Go to `Settings` > `About phone` > `Software information` and tap `Build number` multiple times until the developer mode is enabled.
 
-![about phone](about_phone.jpg)
+![about phone](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/about_phone.jpg)
 
 ### 2. Enable USB debugging
 
  * Go to `Settings` > `Developer options` (can be `Settings` > `System` > `Developer options` on older android versions), scroll down and find `USB debugging` option.
 
-![adb](usb_debugging.jpg)
+![adb](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging.jpg)
 
 ### 3. Download ADB on your computer
 
@@ -45,7 +45,7 @@ Procedures to grant Galaxy Max Hz the WRITE_SECURE_SETTINGS permission using ADB
   
  * Type `cmd` in the address bar and press enter.  This will open Windows Command Prompt.
 
-![opening_cmd](opening_cmd.png)
+![opening_cmd](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/opening_cmd.png)
 
 #### For MacOS: Open up Terminal
 
@@ -63,13 +63,13 @@ Procedures to grant Galaxy Max Hz the WRITE_SECURE_SETTINGS permission using ADB
  * Your phone will prompt `Allow USB debugging` if it's the first time being connected on USB debugging mode.  Tap `OK`.
 
 
-![adb prompt](usb_debugging_prompt.jpg)
+![adb prompt](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg)
 
  * Check the connection by entering the following command followed by an enter. It should show your device ID if successfully connected.
 
  ```adb devices```
  
- ![adb_devices](adb_devices.png)
+ ![adb_devices](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/adb_devices.png)
  
  For macOS:  ```./adb devices ```
  
@@ -82,7 +82,7 @@ Procedures to grant Galaxy Max Hz the WRITE_SECURE_SETTINGS permission using ADB
 
  ```adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS```
 
-![write_secure_settings](write_secure_settings.png)
+![write_secure_settings](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png)
 
 For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
 
