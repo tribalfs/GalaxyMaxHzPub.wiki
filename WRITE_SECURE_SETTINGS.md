@@ -1,107 +1,137 @@
 
-# How to grant WRITE_SECURE_SETTINGS to Galaxy MaxHz using ADB.
+# How to grant WRITE_SECURE_SETTINGS to Galaxy MaxHz using ADB. 
 
-----------------------
-### TLDR
+### Note: This is NOT the same as rooting.
 
- * Run `adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
- 
-----------------------
-[VIDEO GUIDE](https://youtu.be/5lFPUqMC-Bc)
-----------------------
+---
+### TLDR: Execute `adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
+--- 
 
-Procedures to grant Galaxy Max Hz the WRITE_SECURE_SETTINGS permission using ADB:
-----------------------
 
+
+ADB Procedures using a PC:
+----------------------
+#### VIDEO GUIDE
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=5lFPUqMC-Bc" target="_blank"><img src="http://img.youtube.com/vi/5lFPUqMC-Bc/0.jpg" 
+alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
 ### 1. Enable developer mode in phone's settings
+<details>
+ <summary>How?</summary>
 
- * Go to `Settings` > `About phone` > `Software information` and tap `Build number` multiple times until the developer mode is enabled.
+  > Go to `Settings` > `About phone` > `Software information` and tap `Build number` multiple times until the developer mode is enabled.
 
-![about phone](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/about_phone.jpg)
+  > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/about_phone.jpg" width=15% height=15%> 
+</details>
 
-### 2. Enable USB debugging
 
- * Go to `Settings` > `Developer options` (can be `Settings` > `System` > `Developer options` on older android versions), scroll down and find `USB debugging` option.
+#### 2. Enable USB debugging
+<details>
+ <summary>How?</summary>
+  
+ > Go to `Settings` > `Developer options` (can be `Settings` > `System` > `Developer options` on older android versions), scroll down and find `USB debugging` option.
 
-![adb](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging.jpg)
+ > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging.jpg" width=15% height=15%> 
+</details>
 
-### 3. Download ADB on your computer
 
- * Download ADB (platform-tools) to your computer:
+#### 3. Download ADB on your computer
+<details>
+ <summary>How?</summary>
+
+ >  Download ADB (platform-tools) to your computer:
     for [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) |
     for [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip) |
     for [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
     
- * Extract the downloaded zip file.
+ >  Extract the downloaded zip file.
+</details>
 
-### 4. Navigate inside the `platform-tools` folder that you extracted on Windows Explorer or Finder(macOS)
+#### 4. Navigate inside the `platform-tools` folder that you extracted on Windows Explorer or Finder(macOS)
 
+#### 5. Opening the command-line interface
 
-### 5. Opening the command-line interface
+<details>
+ <summary>How?</summary>
 
-#### For Windows: Open up CMD
-  
- * Type `cmd` in the address bar and press enter.  This will open Windows Command Prompt.
+##### For Windows: Open up CMD
 
-![opening_cmd](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/opening_cmd.png)
+ >  Type `cmd` in the address bar and press enter.  This will open Windows Command Prompt.
 
-#### For MacOS: Open up Terminal
-
- * Search `Terminal` from Launchpad and run it.
-
- * Run `sudo -s` and type your user password. **The terminal won't display how much characters you type, it'll remain blank.**
-
- * Run `export PATH=.:$PATH`
-
- **Without this, you will get `adb: command not found` errors.**
+ > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/opening_cmd.png" width=45% height=45%>  
 
 
-### 6. Connecting your phone to your computer
+##### For MacOS: Open up Terminal
 
- * Your phone will prompt `Allow USB debugging` if it's the first time being connected on USB debugging mode.  Tap `OK`.
+ >  Search `Terminal` from Launchpad and run it.
 
+ >  Run `sudo -s` and type your user password. **The terminal won't display how much characters you type, it'll remain blank.**
 
-![adb prompt](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg)
+ >  Run `export PATH=.:$PATH`
 
- * Check the connection by entering the following command followed by an enter. It should show your device ID if successfully connected.
+ >   Without this, you will get `adb: command not found` errors.
+</details>
 
- ```adb devices```
+#### 6. Connecting your phone to your computer
+
+<details>
+ <summary>How?</summary>
+
+>* Your phone will prompt `Allow USB debugging` if it's the first time being connected on USB debugging mode.  Tap `OK`.
+
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg" width=15% height=15%>  
+
+>* Check the connection by entering the following command followed by an enter. It should show your device ID if successfully connected.
+
+> ```adb devices```
  
- ![adb_devices](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/adb_devices.png)
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/adb_devices.png" width=55% height=55%/>
  
- For macOS:  ```./adb devices ```
+>For macOS:  ```./adb devices ```
  
- *  If your device fails to connect to your computer, try connecting it a different USB port and/or using a different USB data cable. If still not connecting, your computer is possibly missing the USB driver for your phone. Check [here to download OEM USB drivers](https://developer.android.com/studio/run/oem-usb#Drivers). Once installed, reboot your PC and redo step no. 6. 
-
+ > If your device fails to connect to your computer, try connecting it a different USB port and/or using a different USB data cable. If still not connecting, your computer is possibly missing the USB driver for your phone. Check [here to download OEM USB drivers](https://developer.android.com/studio/run/oem-usb#Drivers). Once installed, reboot your PC and redo step no. 6. 
+</details>
  
-### 7. Actual granting of WRITE_SECURE_SETTINGS permission to Galaxy Max Hz
+#### 7. Actual granting of WRITE_SECURE_SETTINGS permission to Galaxy Max Hz
 
- * When successfully connected, enter the following command and press enter.  If the command is executed properly, it will return blank.
+<details>
+ <summary>How?</summary>
 
- ```adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS```
+ >* When successfully connected, enter the following command and press enter.  If the command is executed properly, it will return blank.
 
-![write_secure_settings](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png)
+ >```adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS```
 
-For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png" width=55% height=55%/>![write_secure_settings]
 
-### 8. You may now disable the USB debugging settings
+> For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
+</details>
 
- * If you don't need USB debugging, it's recommended to disable it to avoid potential unwanted access.
 
- * Go to `Settings` > `Developer options`, scroll down a page and **disable** `USB debugging` option.
+#### 8. You may now disable the USB debugging settings
 
-**That's it!**
+<details>
+ <summary>How?</summary>
 
+ >* If you don't need USB debugging, it's recommended to disable it to avoid potential unwanted access.
+
+ >* Go to `Settings` > `Developer options`, scroll down a page and **disable** `USB debugging` option.
+
+#### That's it!**
+</details>
 
 ----------------------
-Alternative method:
+
+### Alternative method
+<details>
+ <summary>How?</summary>
+
 If you are using [LADB](https://play.google.com/store/apps/details?id=com.draco.ladb) app:
  * Execute `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
+</details>
 
 ----------------------
 
-You don't have to repeat this process unless you completely uninstall the app and reinstall it.
+### You don't have to repeat this process unless you completely uninstall the app and reinstall it.
 
----------------------
 
