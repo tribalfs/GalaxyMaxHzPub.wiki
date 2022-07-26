@@ -2,25 +2,23 @@
 
 ***
 
-**1. Why is it that we can't download this app in play store and how do we know it's safe?**
+### 1. Why is it that we can't download this app in play store and how do we know it's safe?
 
 > This app targets older android sdk in order to set refresh rates without root requirement. Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk. If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
 
 
-**2. How to activate premium free trial?**
+### 2. How to activate premium free trial?
 
 > Click the 'Activate|Try Premium' button and it will prompt automatically to activate trial if still available on your device. Just click ok.
 
 
-**3. I could not find activation code email in my inbox or I lost my activation code, what should I do?**
+### 3. I could not find activation code email in my inbox or I lost my activation code, what should I do?
 
 > If you purchased via Paypal, activation code email is sent immediately after you purchased. If it's not in your inbox, it may went to your spam folder. If you lost it, please send us your paypal email address or paypal receipt to retrieve your activation code.`
 
 > If you purchased via Google Play Store donation app, just use the Google Play Order Number sent to you by Google. It's the same as the activation code.
 
-**4. What android permissions are being used by the app?**
-   **Why does this app require Accessibility Service permission?**
-   **What data does it access?**
+### 4. What android permissions are being used by the app?  Why does this app require Accessibility Service permission?  What data does it access?
 
 > Permissions
 > * WRITE_SECURE_SETTINGS. Required primarily for switching and overriding motion smoothness mode. Other features requiring it is provided in the app. This needs to be manually granted using ADB.
@@ -36,11 +34,13 @@
 > Data usage and collection. 
 > * No personal data is being collected by the app. Device information being used are only those required for device identification and license validation. When premium license is purchased via paypal, buyer's name and email address is provided by paypal and is solely use for sending activation email and license validation.
 
-**5. I am on adaptive or high refresh rate mode, but why my refresh rate stays at 60hz on some apps like google maps, waze, camera and some other apps > and games even if I set a higher max refresh rate?**
+### 5. I am on adaptive or high refresh rate mode, but why my refresh rate stays at 60hz on some apps like google maps, waze, camera and some other apps and games even if I set a higher max refresh rate?
+
 > Some apps are either (1) blacklisted by the android system to not use the high refresh rates due to compatibility reasons, (2) sets its own preferred refresh rate or (2) controlled by Samsung's game optimizing service (game launcher). GMH app can't force these apps to use higher refresh rates.
 > However, there are some of these apps that are only affected on ADAPTIVE mode only but not on HIGH mode.
 
-**6. How does Quick-Doze Mod work?**
+### 6. How does Quick-Doze Mod work?
+
 > If enabled, the device will quickly enter into doze mode (except when charging) while screen is OFF. This will make a better standby power consumption. Motion detection will not interrupt this doze mod. While in doze, the device periodically enters a maintenance window (MW), during which apps can complete pending work (syncs, jobs, etc.). The device will continue this cycle, doubling the length MW interval each time. The longer the MW interval, the better the battery saving.
 
 > Doze mode may cause notification delays on some apps. It will not affect SMS, notifications delivered using Google's high Priority Firebase Cloud Messaging (FCM; part of google play services) and apps which battery optimizations are disabled.
@@ -50,13 +50,13 @@
 >**Caution: Ensure to disable Doze Mods from other apps (if you have it) when enabling this feature in GMH to avoid conflict or clash .**
 
 
-**7. Why certain refresh rate(s) are missing on my device?**
+### 7. Why certain refresh rate(s) are missing on my device?
 
 > Availability of certain refresh rates is dependent on hardware support and must also be enabled by the manufacturer. The refresh rates show in the Resolutions and Refresh Rate Profiles section of the app are the ones that are enabled.
 
 > In rare circumstances (usually on newly released devices), these values may not be properly read from the device. If you are very certain that it's missing one or more refresh rates, please report it to us so we can override it by using the values from our backend.
 
-**8. How does GMH Adaptive refresh rate mod work?**
+### 8. How does GMH Adaptive refresh rate mod work?
    **Why does my screen flickers when switching refresh rate in low brightness? What's the workaround?**
 
 > For those devices that do NOT have the Samsung's stock Adaptive refresh rate mode, GMH's own Adaptive Mod is applied.
@@ -69,22 +69,22 @@
 
 > This is an issue that GMH can't solve directly. However, you can use GMH brightness threshold for adaptive mod as a workaround which will automatically pause the Adaptive mod when screen brightness falls below the set threshold.
 
-**9. In Adaptive refresh rate mod, I set minimum refresh rate to 48Hz but while watching videos, refresh rate only goes down to 60Hz**
+### 9. In Adaptive refresh rate mod, I set minimum refresh rate to 48Hz but while watching videos, refresh rate only goes down to 60Hz
 
 > On video apps like youtube, the stock default minimum refresh rate is used (usually 60Hz) but it will automatically go down to 48Hz when playing compatible videos (i.e 24fps or 48fps videos) or when available to 24Hz when playing 24fps video.
 
-**10. Refresh rate goes down while playing a GAME.**
+### 10. Refresh rate goes down while playing a GAME.
 
 > While using Adaptive Mod, Galaxy MaxHz pauses refresh rates when it detects an application being opened is a Game. This is to preserve input responsiveness and smoothness while playing. Being the only option available for 3rd party non-root app, Galaxy MaxHz solely relies on CATEGORY_GAME(https://developer.android.com/reference/android/content/pm/ApplicationInfo#CATEGORY_GAME) declared declared in the app's manifest.  However, there are few games that do not provide this manifest declaration. For this case, you can use the `Per-App `settings of Galaxy MaxHz to adjust its refresh rates when necessary.
 
 > Important Note:
 > When you are using "Priority Mode" in Game Launcher, you should add GMH to the excluded list in order to keep it's background service from being killed when opening a game. Not adding GMH to this list can cause abnormal behavior while gaming.
 
-**11. Refresh rate monitor in statusbar is split second late than the overlay. Is this normal?**
+### 11. Refresh rate monitor in statusbar is split second late than the overlay. Is this normal?
 
 > It's due to the limitation by the android system on the frequency of updating the notification content(~2x per second).
 
-**12. ~~Can I add the CQHD+(custom QHD) resolution that supports 96hz/120hz for Note20 Ultra or S20 series device?~~**
+### 12. ~~Can I add the CQHD+(custom QHD) resolution that supports 96hz/120hz for Note20 Ultra or S20 series device?~~
 
 >~~Yes, this option is added for free as requested by some users. If it's not shown in the app, just click the "Reload Profile" in the 3-dot menu while connected to the internet to load profiles from my backend containing such resolution. The backend copies of the resolution and refresh profiles have the following additional resolution:~~
 > ~~Note 20 Ultra: 3087x1439 @ 48/60/96/120 hz~~
@@ -100,13 +100,13 @@
 > Disable "Turn-off Always on Display" option in your device's Power Saving Mode settings.
 > Note: You can use this setting to confirm that PSM on Screen Off is working. AOD turn off after 6-10 seconds.
 
-**14. Refresh Rate is stuck after a long idle while using Adaptive Mod**
+### 14. Refresh Rate is stuck after a long idle while using Adaptive Mod
 
 In rare cases, GMH background process is being destroyed by the system. To avoid this, grant allow background activities or ignore battery optimization to GMH. If you are using Priority Mode in Game Launcher, adding GMH to the excluded list is required.
 
 If the issue still persists, GMH might be crashing on your device. If this is the case, please provide us the crashlog (refer to Questions and Bug Reports section below on how)
 
-**15. How to check if power saving mode and auto disable sync working on screen off?**
+### 15. How to check if power saving mode and auto disable sync working on screen off?
 
 > You can execute the following command in adb after ~10 secs. of turning off the screen.
 > 
@@ -126,7 +126,7 @@ If the issue still persists, GMH might be crashing on your device. If this is th
 
 > The output should be _1_.
 
-**16. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)?**
+### 16. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)?
       **Can I assign different refresh rate or refresh rate mode on per-app basis?**
 
 > Update: **Per app settings** feature is added in Galaxy MaxHz starting **v8.0.0**
