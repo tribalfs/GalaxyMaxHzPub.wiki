@@ -15,6 +15,7 @@ ADB Procedures using a PC:
 alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
 ### 1. Enable developer mode in phone's settings
+
 <details>
  <summary>More</summary>
 
