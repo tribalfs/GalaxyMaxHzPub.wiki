@@ -95,7 +95,7 @@
 > ~~Caution!! It's highly discourage to use this tweak on OneUI4.*. CQHD causes display to shrink after reboot or long sleep that causes difficulty on entering the lockscreen~~.
 > Starting v8.0.0, CQHD+ will not be provided anymore in the backend due to some undesirable experience reported by some users.
 
-**13. I enabled Power Saving Mode on Screen-off and the Always on Display (AOD) stopped working?**
+###13. I enabled Power Saving Mode on Screen-off and the Always on Display (AOD) stopped working?
 
 > Disable "Turn-off Always on Display" option in your device's Power Saving Mode settings.
 > Note: You can use this setting to confirm that PSM on Screen Off is working. AOD turn off after 6-10 seconds.
@@ -126,8 +126,7 @@ If the issue still persists, GMH might be crashing on your device. If this is th
 
 > The output should be _1_.
 
-### 16. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)?
-      **Can I assign different refresh rate or refresh rate mode on per-app basis?**
+### 16. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)? Can I assign different refresh rate or refresh rate mode on per-app basis?
 
 > Update: **Per app settings** feature is added in Galaxy MaxHz starting **v8.0.0**
 
@@ -165,3 +164,27 @@ If the issue still persists, GMH might be crashing on your device. If this is th
 <img src="https://forum.xda-developers.com/attachments/screenshot_20220424-003032_tasker-jpg.5596345" width=20% height=20%>
 <img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195737_tasker-jpg.5519497" width=20% height=20%>
 <img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195715_tasker-jpg.5519499" width=20% height=20%>
+
+### 17. If I uninstall the app, will it restore the phone to its stock settings
+
+> Yes, just set the max hz and min hz back to the default values and disable all screen off mods before uninstalling.
+
+### 18. I have a rooted device and modified the device model number, will it work?
+
+> It can affect premium features on the device and can cause issue as refresh rate profiles are loaded based on the device model number.
+
+### 19. Why is it that when I enable Auto SENSORS OFF, the notification panels gets expanded very quickly every time I unlock the device ? Can you make Auto SENSORS OFF deactivate when the screen turns on instead of device unlock?
+
+> Since the api behind android's SENSORS OFF feature is highly restricted and inaccessible by 3rd party on stock roms, GMH's Auto SENSORS OFF option is implemented using touch simulations on the Sensors Off tile which require the notification panel to be expanded when switching this tile on and off. Thus, requiring to put the SENSORS OFF tile within the first 4 positions.
+
+> Unfortunately, it is not possible to disable SENSORS OFF while device is locked. This android feature is restricted not to be turned-off with locked screen.
+```@Override
+public void setIsEnabled(boolean isEnabled) {
+  // Don't allow sensors to be reenabled from the lock screen.    if (mIsEnabled && mKeyguardManager.isKeyguardLocked()) {
+     return;
+  }
+mMetricsFeatureProvider.action(getApplicationContext(), SettingsEnums.QS_SENSOR_PRIVACY, isEnabled);
+mIsEnabled = isEnabled;
+mSensorPrivacyManager.setSensorPrivacy(isEnabled);
+}``
+
