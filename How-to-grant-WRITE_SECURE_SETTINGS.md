@@ -103,7 +103,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
  
 > _Tip: Copy and paste above command for accuracy._
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png" width=70% height=70%/>
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png" width=90% height=90%/>
 
 > For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
 </details>
