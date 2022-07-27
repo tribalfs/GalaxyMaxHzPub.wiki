@@ -58,7 +58,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
  >  Type `cmd` in the address bar and press enter.  This will open Windows Command Prompt.
 
- > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/opening_cmd.png" width=50% height=50%>  
+ > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/opening_cmd.png" width=70% height=70%>  
 
 
 ##### For MacOS: Open up Terminal
@@ -79,7 +79,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
 >* Your phone will prompt `Allow USB debugging` if it's the first time being connected on USB debugging mode.  Tap `OK`.
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg" width=15% height=15%>  
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg" width=40% height=40%>  
 
 >* Check the connection by entering the following command followed by an enter. It should show your device ID if successfully connected.
 
@@ -103,7 +103,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
  
 > _Tip: Copy and paste above command for accuracy._
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png" width=55% height=55%/>
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png" width=70% height=70%/>
 
 > For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
 </details>
