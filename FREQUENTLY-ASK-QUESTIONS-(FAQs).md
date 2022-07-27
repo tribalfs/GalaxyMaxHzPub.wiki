@@ -49,6 +49,7 @@
 
 <details>
  <summary>Click to show</summary>
+
 > If enabled, the device will quickly enter into doze mode (except when charging) while screen is OFF. This will make a better standby power consumption. Motion detection will not interrupt this doze mod. While in doze, the device periodically enters a maintenance window (MW), during which apps can complete pending work (syncs, jobs, etc.). The device will continue this cycle, doubling the length MW interval each time. The longer the MW interval, the better the battery saving.
 
 > Doze mode may cause notification delays on some apps. It will not affect SMS, notifications delivered using Google's high Priority Firebase Cloud Messaging (FCM; part of google play services) and apps which battery optimizations are disabled.
