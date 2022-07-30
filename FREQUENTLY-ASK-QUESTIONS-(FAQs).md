@@ -6,7 +6,9 @@
 > This app targets older android sdk in order to set refresh rates without root requirement. Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk. If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
 
 > If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
-> Just download [GMH Donation app](https://play.google.com/store/apps/details?id=com.tribalfs.gmh_donate) and use it to pay.
+> Just install GMH Donation app from Google play store and use it to pay.
+
+<a href='https://play.google.com/store/apps/details?id=com.tribalfs.gmh_donate&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='25%' height='25%' alt='Get it on Google Play'/></a>
 > Note: The price might be slightly higher due to the relatively higher tax imposed on play store.
 </details>
 
