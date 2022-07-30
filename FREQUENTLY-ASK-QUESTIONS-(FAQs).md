@@ -1,9 +1,13 @@
-### 1. Why is it that we can't download this app in play store and how do we know it's safe?
+### 1. Why is it that we can't download this app in play store and how do we know it's safe? If I can't pay using Paypal, are there other payment options?
 
 <details>
  <summary>Click to show</summary>
 
 > This app targets older android sdk in order to set refresh rates without root requirement. Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk. If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
+
+> If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
+> Just download [GMH Donation app](https://play.google.com/store/apps/details?id=com.tribalfs.gmh_donate) and use it to pay.
+> Note: The price might be slightly higher due to the relatively higher tax imposed on play store.
 </details>
 
 
