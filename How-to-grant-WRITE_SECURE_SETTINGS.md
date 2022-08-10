@@ -19,7 +19,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 <details>
  <summary>More</summary>
 
-  > Go to `Settings` > `About phone` > `Software information` and tap `Build number` multiple times until the developer mode is enabled.
+  > Go to **Settings** > **About phone** > **Software information_** and tap **Build number** multiple times until the developer mode is enabled.
 
   > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/about_phone.jpg" width=40% height=40%> 
 </details>
@@ -29,7 +29,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 <details>
  <summary>More</summary>
   
- > Go to `Settings` > `Developer options` (can be `Settings` > `System` > `Developer options` on older android versions), scroll down and find `USB debugging` option.
+ > Go to **Settings** > **Developer options** (can also be **Settings** > **System** > **Developer options** on older android versions), scroll down and find **USB debugging** option.
 
  > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging.jpg" width=40% height=40%> 
 </details>
@@ -39,7 +39,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 <details>
  <summary>More</summary>
 
- >  Download ADB (platform-tools) to your computer:
+ >  Download ADB (`platform-tools`) to your computer:
     for [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) |
     for [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip) |
     for [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
@@ -77,7 +77,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 <details>
  <summary>More</summary>
 
->* Your phone will prompt `Allow USB debugging` if it's the first time being connected on USB debugging mode.  Tap `OK`.
+>* Your phone will prompt **Allow USB debugging** if it's the first time being connected on USB debugging mode.  Tap **OK**.
 
 > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg" width=40% height=40%>  
 
@@ -116,7 +116,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
  >* If you don't need USB debugging, it's recommended to disable it to avoid potential unwanted access.
 
- >* Go to `Settings` > `Developer options`, scroll down a page and **disable** `USB debugging` option.
+ >* Go to **Settings** > **Developer options**, scroll down a page and disable **USB debugging** option.
 
 #### That's it!**
 </details>
