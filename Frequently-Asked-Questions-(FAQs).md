@@ -125,20 +125,19 @@
 > It's due to the limitation by the android system on the frequency of updating the notification content(~2x per second).
 </details>
 
-### 12. ~~Can I add the CQHD+(custom QHD) resolution for Note20 Ultra or S20 series device?~~
+### 12. ~~I can't see CQHD+(custom QHD) resolution option on my Note20 Ultra or S20 series device?~~
 
 <details>
  <summary>Click to show</summary>
 
->~~Yes, this option is added for free as requested by some users. If it's not shown in the app, just click the "Reload Profile" in the 3-dot menu while connected to the internet to load profiles from my backend containing such resolution. The backend copies of the resolution and refresh profiles have the following additional resolution:~~
-> ~~Note 20 Ultra: 3087x1439 @ 48/60/96/120 hz~~
-> ~~S20/S20+/S20Ultra: 3180x1431 @ 60/96/120 hz~~
+>If it's not shown in the app, just click the "Reload Profile" in the 3-dot menu while connected to the internet to load profiles from our backend containing such resolution. The backend copies of the resolution and refresh rate profiles have the following additional resolution:
+> Note 20 Ultra: 3087x1439 @ 48/60/96/120 hz
+> S20/S20+/S20Ultra: 3180x1431 @ 60/96/120 hz
 
-> ~~Note: The CQHD+ resolution (as well as the system pre-defined resolutions) is applied by using the hidden android IWindowManager api (equivalent to "adb shell wm size .." command in adb). How the system or applications handle custom resolutions varies and not guaranteed and beyond control of GMH. Apps that strictly observed pre-defined system resolutions (i.e. using display modes) will not benefit on this.~~
+> Note: The CQHD+ resolution (as well as the system pre-defined resolutions) is applied by using the hidden android IWindowManager api (equivalent to "adb shell wm size .." command in adb). How the system or applications handle custom resolutions varies and not guaranteed and beyond control of GMH. Apps that strictly observed pre-defined system resolutions (i.e. using display modes) will not benefit on this.
 
-> ~~**Caution!! It's highly discourage to use this tweak on OneUI4.*. CQHD causes displayed UI to shrink after reboot or long sleep that causes difficulty on entering the lockscreen**~~.
+> **Caution!! It's highly discourage to use this tweak on OneUI4.*. CQHD causes displayed UI to shrink after reboot or long sleep that causes difficulty on entering the lockscreen**.
 
-> **Starting v8.0.0, CQHD+ will not be provided anymore by the backend on OneUI4.* devices due to some undesirable experiences of shrinking UI reported by some users.**
 </details>
 
 ### 13. I enabled Power Saving Mode on Screen-off and the Always on Display (AOD) stopped working?
