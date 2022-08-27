@@ -1,4 +1,3 @@
-## Sharing Outside XDA:
 
 Feel free to share this app anywhere as long as proper credits and reference to appropriate XDA forum thread are provided. Questions and discussions are highly recommended to done inside the XDA forum thread.
 
