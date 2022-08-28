@@ -125,7 +125,7 @@
 > It's due to the limitation by the android system on the frequency of updating the notification content(~2x per second).
 </details>
 
-### 12. ~~I can't see CQHD+(custom QHD) resolution option on my Note20 Ultra or S20 series device?~~
+### 12. I can't see CQHD+(custom QHD) resolution option on my Note20 Ultra or S20 series device?
 
 <details>
  <summary>Click to show</summary>
