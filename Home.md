@@ -1,5 +1,5 @@
 ## Questions
-Please post your questions in the XDA forum thread for dedicated for your device/model. If no such dedicated thread, please send me a direct message instead. Feel free to ask questions relevant to this app here but ensure to read the FAQs[] first before doing so 
+Please post your questions in the XDA forum thread dedicated for your device/model. If no such dedicated thread, please send me a direct message instead. Feel free to ask questions relevant to this app here but ensure to read the FAQs[] first before doing so 
 
 
 ## Bug Reporting
