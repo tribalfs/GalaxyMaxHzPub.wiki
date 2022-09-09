@@ -8,6 +8,8 @@
 > If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
 > Just install GMH Donation app from Google play store and use it to pay.
 
+> If google play protect will prompt during install that the app is built for older version of android and doesn't include the latest privacy protections, you can ignore it and proceed to the installation. For privacy related concern, please refer to [FAQ No. 3](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-%28FAQs%29/_edit#3-what-android-permissions-are-being-used-by-the-app--why-does-this-app-require-accessibility-service-permission--what-data-does-it-access).
+
 <a href='https://play.google.com/store/apps/details?id=com.tribalfs.gmh_donate&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='25%' height='25%' alt='Get it on Google Play'/></a>
 > Note: The price might be slightly higher due to the relatively higher tax imposed on play store.
 </details>
