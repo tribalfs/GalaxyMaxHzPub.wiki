@@ -45,7 +45,15 @@
 > * No personal data is being collected by the app. Device information being used are only those required for device identification and license validation. When premium license is purchased via paypal, buyer's name and email address is provided by paypal and is solely use for sending activation email and license validation.
 </details>
 
-### 4. I am on adaptive or high refresh rate mode, but why my refresh rate stays at 60hz on some apps like google maps, waze, camera and some other apps and games even if I set a higher max refresh rate?
+### 4. I have a modified ROM, will this app work?
+
+<details>
+ <summary>Click to show</summary>
+> The app may or may not work depending on app's dependencies modified. Tweaks that modify the device model number will cause bugs on the app.
+
+</details>
+
+### 5. I am on adaptive or high refresh rate mode, but why my refresh rate stays at 60hz on some apps like google maps, waze, camera and some other apps and games even if I set a higher max refresh rate?
 
 <details>
  <summary>Click to show</summary>
@@ -53,28 +61,15 @@
 > Some apps are either (1) blacklisted by the android system to not use the high refresh rates due to compatibility reasons, (2) sets its own preferred refresh rate or (2) controlled by Samsung's game optimizing service (game launcher). GMH app can't force these apps to use higher refresh rates.
 </details>
 
-### 5. How does Quick-Doze Mod work?
+
+### 6. Why some refresh rates are not available on my device?
 
 <details>
  <summary>Click to show</summary>
 
-> If enabled, the device will quickly enter into doze mode (except when charging) while screen is OFF. This will make a better standby power consumption. Motion detection will not interrupt this doze mod. While in doze, the device periodically enters a maintenance window (MW), during which apps can complete pending work (syncs, jobs, etc.). The device will continue this cycle, doubling the length MW interval each time. The longer the MW interval, the better the battery saving.
+> Availability of certain refresh rates is dependent on hardware support and must also be enabled by the manufacturer. The refresh rates shown in the Resolutions and Refresh Rate Profiles section of the app are the ones that are enabled.
 
-> Doze mode may cause notification delays on some apps. It will not affect SMS, notifications delivered using Google's high Priority Firebase Cloud Messaging (FCM; part of google play services) and apps which battery optimizations are disabled.
-
-> Doze mode will deactivate once the device is unlocked.
-
->**Caution: Ensure to disable Doze Mods from other apps (if you have it) when enabling this feature in GMH to avoid conflict or clash .**
-</details>
-
-### 6. Why certain refresh rate(s) are missing on my device?
-
-<details>
- <summary>Click to show</summary>
-
-> Availability of certain refresh rates is dependent on hardware support and must also be enabled by the manufacturer. The refresh rates show in the Resolutions and Refresh Rate Profiles section of the app are the ones that are enabled.
-
-> In rare circumstances (usually on newly released devices), these values may not be properly read from the device. If you are very certain that it's missing one or more refresh rates, please report it to us so we can override it by using the values from our backend.
+> However, in rare circumstances their might be error on these values read by the app from the device. If you are certain that it's missing one or more refresh rates, please report it to us so we can override these values.
 </details>
 
 ### 7. How does GMH Adaptive Mod work? 
@@ -84,9 +79,9 @@
 
 > For those devices that do NOT have the Samsung's stock Adaptive refresh rate mode, GMH's own Adaptive Mod is applied.
 
-> For those devices which support Samsung's stock adaptive refresh rate, the stock adaptive refresh rate is applied 'AS IS' even when the max/peak refresh rate is changed. GMH Adaptive Mod is only applied when overriding the default minimum refresh for adaptive for a lower value.
+> For those devices which support Samsung's stock adaptive refresh rate, the stock adaptive refresh rate is applied 'AS IS' even when the max/peak refresh rate is changed. GMH Adaptive Mod is only applied when overriding the default minimum refresh for adaptive to a lower value.
 
-> GMH Adaptive Mod aims to replicate the stock adaptive mode behavior. It's design not to only detect touches but also the changes on the views being displayed on screen similar to Samsung's stock adaptive implementation. Please note though that GMH adaptive mod has some limitations like it's not being able to detect videos playing (no android API available for 3rd party apps) - it only adjust the refresh rate based on the video app's manifest declaration as being a video app. But not all video apps has this declaration. It may also not able to detect S-Pen continuous writings on some apps surface.  Please use the **Per-App** settings feature of Galaxy MaxHz to adjust refresh rate to desired (v8+).
+> GMH Adaptive Mod aims to replicate the stock adaptive mode behavior. It's design not to only detect touches but also the changes on the views being displayed on screen similar to Samsung's stock adaptive implementation. Please note though that GMH Adaptive Mod has some limitations like it's not being able to detect videos playing (no android API available for 3rd party apps) - it only adjust the refresh rate based on the video app's manifest declaration as being a video app. But not all video apps has this manifest declaration. It may also not able to detect S-Pen continuous writings on some apps surface.  Please use the **Per-App** settings feature of Galaxy MaxHz to adjust refresh rate to desired (v8+).
 </details>
 
 ### 8. Why sometimes I notice my color shift when refresh rate switches in low brightness? What's the workaround?
@@ -99,32 +94,32 @@
 > This is an issue that GMH can't solve directly. However, you can use GMH brightness threshold for adaptive mod as a workaround which will automatically pause the Adaptive mod when screen brightness falls below the set threshold.
 </details>
 
-### 9. In Adaptive refresh rate mod, I set minimum refresh rate to 48Hz but while watching videos, refresh rate only goes down to 60Hz
+### 9. The lowest Hz my device supports is 48Hz. However, while watching videos refresh rate only goes down to 60Hz even if I set minimum refresh rate to 48Hz.
 
 <details>
  <summary>Click to show</summary>
 
-> On video apps like youtube, the stock default minimum refresh rate is used (usually 60Hz) but it will automatically go down to 48Hz when playing compatible videos (i.e 24fps or 48fps videos) or when available to 24Hz when playing 24fps video.
+> On video apps like youtube, the video playback refresh rate is set to best compatible refresh rate available. For 30fps/60fps videos (which most youtube videos are), these are played using 60Hz. For 24fps or 48fps videos, refresh rate will go down 48Hz.
 </details>
 
-### 10. Refresh rate goes down while playing a GAME.
+### 10. Refresh rate keep switching down while playing a GAME.
 
 <details>
  <summary>Click to show</summary>
 
-> While using Adaptive Mod, Galaxy MaxHz pauses refresh rates when it detects an application being opened is a Game. This is to preserve input responsiveness and smoothness while playing. Being the only option available for 3rd party non-root app, Galaxy MaxHz solely relies on CATEGORY_GAME(https://developer.android.com/reference/android/content/pm/ApplicationInfo#CATEGORY_GAME) declared declared in the app's manifest.  However, there are few games that do not provide this manifest declaration. For this case, you can use the `Per-App `settings of Galaxy MaxHz to adjust its refresh rates when necessary.
+> While using Adaptive Mod, Galaxy MaxHz pauses refresh rates when it detects an application being opened is a Game. This is to preserve input responsiveness and smoothness while playing. Galaxy MaxHz solely relies on [CATEGORY_GAME](https://developer.android.com/reference/android/content/pm/ApplicationInfo#CATEGORY_GAME) declaration found in the game app's manifest as it's only option.  However, there are some games that do not have this manifest declaration specially those which are installed not directly from Play Store.  For this case, you can use the `Per-App `settings of Galaxy MaxHz to adjust its refresh rates to desired (added in v8.0.0).
 
 > Important Note:
 > When you are using "Priority Mode" in Game Launcher, you should add GMH to the excluded list in order to keep it's background service from being killed when opening a game. Not adding GMH to this list can cause abnormal behavior while gaming.
 </details>
 
 
-### 11. Refresh rate monitor in statusbar is split second late than the overlay. Is this normal?
+### 11.  The "Show refresh rate" tool found in "Developer option" shows faster switching down of refresh rate when compared to what is shown in the app's "Refresh rate monitor". Why?
 
 <details>
  <summary>Click to show</summary>
 
-> It's due to the limitation by the android system on the frequency of updating the notification content(~2x per second).
+> The Refresh rate monitor in GMH is implemented by registering a [DisplayManager.DisplayListener](https://developer.android.com/reference/android/hardware/display/DisplayManager#registerDisplayListener(android.hardware.display.DisplayManager.DisplayListener,%20android.os.Handler)) to listen from [DisplayListener.onDisplayChanged](https://developer.android.com/reference/android/hardware/display/DisplayManager.DisplayListener#onDisplayChanged(int)) callback and outputting the refresh rate queried via [Display.getRefreshRate](https://developer.android.com/reference/android/view/Display#getRefreshRate()) as described in this [article](https://android-developers.googleblog.com/2020/04/high-refresh-rate-rendering-on-android.html#fnref2). Why does the switching down timing differs from the what is shown in Show refresh rate in dev option in my Samsung phone? Sorry, we have not found any documentation addressing this - it is still a mystery to us.  Both were used to be consistent in Android 11. 
 </details>
 
 ### 12. I can't see CQHD+(custom QHD) resolution option on my Note20 Ultra or S20 series device?
@@ -142,16 +137,8 @@
 
 </details>
 
-### 13. I enabled Power Saving Mode on Screen-off and the Always on Display (AOD) stopped working?
 
-<details>
- <summary>Click to show</summary>
-
-> Disable "Turn-off Always on Display" option in your device's Power Saving Mode settings.
-> Note: You can use this setting to confirm that PSM on Screen Off is working. AOD turn off after 6-10 seconds.
-</details>
-
-### 14. Refresh Rate is stuck after a long idle while using Adaptive Mod
+### 13. Refresh Rate is stuck after a long idle while using Adaptive Mod
 
 <details>
  <summary>Click to show</summary>
@@ -161,7 +148,7 @@
 > If the issue still persists, GMH might be crashing on your device. If this is the case, please provide us the crashlog (refer to Questions and Bug Reports section on how)
 </details>
 
-### 15. How to check if power saving mode and auto disable sync working on screen off?
+### 14. How to check if power saving mode and auto disable sync working on screen off?
 
 <details>
  <summary>Click to show</summary>
@@ -185,7 +172,7 @@
 > The output should be `1`.
 </details>
 
-### 16. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)? Can I assign different refresh rate or refresh rate mode on per-app basis?
+### 15. How to setup GMH with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)? Can I assign different refresh rate or refresh rate mode on per-app basis?
 
 <details>
  <summary>Click to show</summary>
@@ -232,7 +219,7 @@
 >  **Update: `Per-app` settings feature is added to Galaxy MaxHz starting v8.0.0**
 </details>
 
-### 17. If I uninstall the app, will it restore the phone to its stock settings. The reboot.
+### 16. If I uninstall the app, will it restore the phone to its stock settings. The reboot.
 
 <details>
  <summary>Click to show</summary>
@@ -241,23 +228,12 @@
 
 </details>
 
-### 18. I have a rooted device and modified the device model number, will it work?
 
-<details>
- <summary>Click to show</summary>
-
-> It can affect premium features on the device and can cause issue as refresh rate profiles are loaded based on the device model number.
-
-</details>
-
-
-### 19. Why is it that when I enable Auto SENSORS OFF, the notification panels gets expanded very quickly every time I unlock the device ? Can you make Auto SENSORS OFF deactivate when the screen turns on instead of device unlock?
+### 17. Why is it that when I enable Auto SENSORS OFF, the notification panels gets expanded very quickly every time I unlock the device ? Can you make Auto SENSORS OFF deactivate when the screen turns on instead of device unlock?
 
 
 <details>
  <summary>Click to show</summary>
-
-> Since the api behind android's SENSORS OFF feature is highly restricted and inaccessible by 3rd party on stock roms, GMH's Auto SENSORS OFF option is implemented using touch simulations on the Sensors Off tile which require the notification panel to be expanded when switching this tile on and off. Thus, requiring to put the SENSORS OFF tile within the first 4 positions.
 
 > Unfortunately, it is not possible to disable SENSORS OFF while device is locked. This android feature is restricted not to be turned-off with locked screen.
 
@@ -272,4 +248,7 @@ public void setIsEnabled(boolean isEnabled) {
  mSensorPrivacyManager.setSensorPrivacy(isEnabled);
  }
 ```
+> Since the api behind android's SENSORS OFF feature is highly restricted and inaccessible by 3rd party on stock roms, GMH's Auto SENSORS OFF option is implemented using touch simulations on the Sensors Off tile which require the notification panel to be expanded when switching this tile on and off. Thus, requiring to put the SENSORS OFF tile within the first 4 positions.
+
+>Important: The method is already blocked in OneUI5.0
 </details>
