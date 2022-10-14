@@ -1,5 +1,5 @@
 ## Questions
-Please post your questions in the XDA forum thread dedicated for your device/model. If no such dedicated thread, please send me a direct message instead. Feel free to ask questions relevant to this app here but ensure to read GMH wiki first specially the [FAQs](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-(FAQs)) first before doing so.  Questions posted in the wrong thread will not be prioritized or will be ignored.
+Please post your questions in the XDA forum thread dedicated for your device/model ([XDA threads](https://forum.xda-developers.com/search/49945053/?q=Galaxy+Max+Hz&c[title_only]=1&c[users]=tribalfs&o=relevance)).  If no such dedicated thread, please send me a direct message instead. Feel free to ask questions relevant to this app here but ensure to read GMH wiki first specially the [FAQs](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-(FAQs)) first before doing so.  Questions posted in the wrong thread will not be prioritized or will be ignored.
 
 
 ## Bug Reporting
