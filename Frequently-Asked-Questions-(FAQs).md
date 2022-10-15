@@ -1,9 +1,10 @@
-### 1. Why is it that we can't download this app in play store and how do we know it's safe? If I can't pay using Paypal, are there other payment options?
+### 1. Why is it that we can't download this app in play store and how do we know it's safe? If I can't pay using Paypal, are there other payment options? The app also prompts `This app was built for an older version of Android...` when opened (for first time). 
 
 <details>
  <summary>Click to show</summary>
 
-> This app targets older android sdk in order to set refresh rates without root requirement. Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk. If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
+> This app targets older android sdk in order to set refresh rates without root requirement.  Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk.  This is also the reason why it prompts `This app was built for an older version of Android...` when opened for the first time. Just ignore it and click Ok. If OK button is not visible, just tap the blank space on the lowest portion of the dialog. It should show again.
+>If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
 
 > If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
 > Just install GMH Donation app from Google play store and use it to pay.  The activation code will be provided in the donation app which you can you use to activate Galaxy MaxHz on the device. In rare circumstances, the activation code may not be shown in the donation app. In this case, just use the Google Play Order Number as the activation code. It is the same as the activation code.
