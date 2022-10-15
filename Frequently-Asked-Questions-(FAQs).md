@@ -138,12 +138,13 @@
 </details>
 
 
-### 13. Refresh Rate is stuck after a long idle while using Adaptive Mod
+### 13. Adaptive Mod or Per-app settings stopped working after a long idle
 
 <details>
  <summary>Click to show</summary>
 
 > In rare cases, GMH background process is being destroyed by the system. To avoid this, grant allow background activities or ignore battery optimization  to GMH. If you are using Priority Mode in Game Launcher, adding GMH to the excluded list is required.
+> On some device, disable "Authorization Monitoring" in Developer option.
 
 > If the issue still persists, GMH might be crashing on your device. If this is the case, please provide us the crashlog (refer to Questions and Bug Reports section on how)
 </details>
