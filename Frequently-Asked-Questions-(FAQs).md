@@ -139,13 +139,13 @@
 </details>
 
 
-### 13. Adaptive Mod or Per-app settings stopped working after a long idle
+### 13. Adaptive Mod or Per-app settings stopped working after a long idle or after reboot
 
 <details>
  <summary>Click to show</summary>
 
 > In rare cases, GMH background process is being destroyed by the system. To avoid this, grant allow background activities or ignore battery optimization  to GMH. If you are using Priority Mode in Game Launcher, adding GMH to the excluded list is required.
-> On some device, disable "Authorization Monitoring" in Developer option.
+> On some device, ensure to allow or add Galaxy MaxHz in the device Autostart settings.
 
 > If the issue still persists, GMH might be crashing on your device. If this is the case, please provide us the crashlog (refer to Questions and Bug Reports section on how)
 </details>
