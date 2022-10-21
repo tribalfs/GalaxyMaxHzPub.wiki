@@ -211,11 +211,9 @@
 
 > ~~That's it. Repeat the same procedures for a different app or set of apps that you want to apply different GMH configurations.~~
 
- <img src="https://forum.xda-developers.com/attachments/screenshot_20220424-002948_tasker-jpg.5596341" width=200 height=140>
- <img src="https://forum.xda-developers.com/attachments/screenshot_20220424-002953_tasker-jpg.5596343" width=200 height=140>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220424-003032_tasker-jpg.5596345" width=200 height=140>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195737_tasker-jpg.5519497" width=200 height=140>
-<img src="https://forum.xda-developers.com/attachments/screenshot_20220121-195715_tasker-jpg.5519499" width=200 height=140>
+ <img src="https://play-lh.googleusercontent.com/jGky_x43S-Tf8A2UruPWoeiVh3kHJbte_foM_4tIr9KIcXpjZkjmVmD3XBWbkOfAXus" width=200 height=140>
+ <img src="https://play-lh.googleusercontent.com/S9dhlTOF3URDqz6tSAy8SW6pn8maXZNYlwUQ4xURrqRP7ABHKn0egRlDwNyNFfwG9CA" width=200 height=140>
+<img src="https://play-lh.googleusercontent.com/Yz-KBG-rd9sdnRmOviv4-xjFtBnmq_WLYBWZ8oHDwQNC28EU2Tjfb5WoJs4egDYtvs4" width=200 height=140>
 
 
 >  **Update: `Per-app` settings feature is added to Galaxy MaxHz starting v8.0.0**
