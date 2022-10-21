@@ -1,7 +1,8 @@
 ## Questions
-Please post your questions in the XDA forum thread dedicated for your device/model ([XDA threads](https://forum.xda-developers.com/search/49945053/?q=Galaxy+Max+Hz&c[title_only]=1&c[users]=tribalfs&o=relevance)).  If no such dedicated thread, please send me a direct message instead. Feel free to ask questions relevant to this app here but ensure to read GMH wiki first specially the [FAQs](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-(FAQs)) first before doing so.  Questions posted in the wrong thread will not be prioritized or will be ignored.
+Please post your questions in the XDA forum thread dedicated for your device/model*.  If no such dedicated thread, please send me a direct message instead. Feel free to ask questions relevant to this app but ensure to read GMH wiki first specially the [Frequently Asked Questions(FAQs)](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-(FAQs)) before doing so.  Questions posted in the wrong thread will not be prioritized or will be ignored.
 
+*[List of existing XDA forum threads](https://forum.xda-developers.com/search/49945053/?q=Galaxy+Max+Hz&c[title_only]=1&c[users]=tribalfs&o=relevance)
 
 ## Bug Reporting
 To report bugs, you can submit a [bug report form in Galaxy MaxHz public github](https://github.com/tribalfs/GalaxyMaxHzPub/issues/new?assignees=&labels=&template=bug_report.md&title=)
-. Please ensure to include all relevant details for us to have a better chance to reproduce the issue. Bug reports with incomplete details will not be prioritized.
+. Please ensure to include all relevant details for us to have a better chance to reproduce the issue. Bug reports with incomplete details will not be prioritized or will be ignored.
