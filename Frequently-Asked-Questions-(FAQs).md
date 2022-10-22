@@ -24,7 +24,6 @@
 > If you purchased via Paypal, activation code email is sent immediately after you purchased. If it's not in your inbox, it may went to your spam folder. If you lost it, please send us your paypal email address or paypal receipt to retrieve your activation code.`
 
 > If you purchased via Google Play Store donation app, just use the Google Play Order Number sent to you by Google. It's the same as the activation code. 
- If you lost it, you can access your Google Play order history on https://play.google.com/store/account/orderhistory.
 </details>
 
 ### 3. What android permissions are being used by the app?  Why does this app require Accessibility Service permission?  What data does it access?
