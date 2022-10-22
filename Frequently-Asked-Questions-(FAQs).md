@@ -7,7 +7,7 @@
 >If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
 
 > If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
-> Just install GMH Donation app from Google play store and use it to pay.  The activation code will be provided in the donation app which you can you use to activate Galaxy MaxHz on the device. In rare circumstances, the activation code may not be shown in the donation app. In this case, just use the Google Play Order Number as the activation code. It is the same as the activation code. Note: Price in Google Play Store maybe higher due to higher charges by Google.
+> Just install GMH Donation app from Google play store and use it to pay.  The activation code will be provided in the donation app which you can you use to activate Galaxy MaxHz on the device. In rare circumstances, the activation code may not be shown in the donation app. In this case, just use the Google Play Order Number as the activation code. It is the same as the activation code. Note: Price in Google Play Store maybe higher due to higher charges by Google. 
 
 > If google play protect will prompt during install that the app is built for older version of android and doesn't include the latest privacy protections, you can ignore it and proceed to the installation. For privacy related concern, please refer to [FAQ No. 3](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-%28FAQs%29/_edit#3-what-android-permissions-are-being-used-by-the-app--why-does-this-app-require-accessibility-service-permission--what-data-does-it-access).
 
@@ -23,7 +23,8 @@
 
 > If you purchased via Paypal, activation code email is sent immediately after you purchased. If it's not in your inbox, it may went to your spam folder. If you lost it, please send us your paypal email address or paypal receipt to retrieve your activation code.`
 
-> If you purchased via Google Play Store donation app, just use the Google Play Order Number sent to you by Google. It's the same as the activation code.
+> If you purchased via Google Play Store donation app, just use the Google Play Order Number sent to you by Google. It's the same as the activation code. 
+ If you lost it, You can access your Google Play order history on https://play.google.com/store/account/orderhistory.
 </details>
 
 ### 3. What android permissions are being used by the app?  Why does this app require Accessibility Service permission?  What data does it access?
