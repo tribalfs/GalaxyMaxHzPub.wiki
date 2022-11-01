@@ -1,4 +1,4 @@
-### 1. Why is it that we can't download this app in play store and how do we know it's safe? If I can't pay using Paypal, are there other payment options? The app also prompts `This app was built for an older version of Android...` when opened (for first time). 
+### 1. Why is it that we can't download this app in play store and how do we know it's safe? If I can't pay using Paypal, are there other payment options? Why it's a single device license? The app also prompts `This app was built for an older version of Android...` when opened (for first time).  
 
 <details>
  <summary>Click to show</summary>
@@ -6,13 +6,20 @@
 > This app targets older android sdk in order to set refresh rates without root requirement.  Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk.  This is the same reason why it prompts `This app was built for an older version of Android...` when opened for the first time. Just ignore it and click Ok. If OK button is not visible, just tap the blank space on the lowest portion of the dialog. It should show again.
 >If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
 
-> If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
-> Just install GMH Donation app from Google play store and use it to pay.  The activation code will be provided in the donation app which you can you use to activate Galaxy MaxHz on the device. In rare circumstances, the activation code may not be shown in the donation app. In this case, just use the Google Play Order Number as the activation code. It is the same as the activation code. Note: Price in Google Play Store maybe higher due to higher charges by Google. 
-
 > If google play protect will prompt during install that the app is built for older version of android and doesn't include the latest privacy protections, you can ignore it and proceed to the installation. For privacy related concern, please refer to [FAQ No. 3](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-%28FAQs%29/_edit#3-what-android-permissions-are-being-used-by-the-app--why-does-this-app-require-accessibility-service-permission--what-data-does-it-access).
+
+> #### Why it's a single device license?
+> Short answer: It is not capable of determining who the owner of the device is.
+
+> Being a non-Google Play published app, GMH doesn't have an access to Google Play Billing service which provides a developer ways of validating if the device (where his app is installed to) is associated to the google account which already purchased its license. GPB system does the management of these licenses.  GMH can not implement this as the implementation requires app to be published in Google Play Store. It is not capable of determining what google account is associated to the device it was installed to. Thus, it doesn't have a way of validating ownership and therefore can not implement licensing on per user/account basis.
+
+> #### If I can't pay using Paypal, are there other payment options?
+> If you want to get GMH Premium features and/or support GMH development but Paypal is not available in your place, you can pay using Google Play Store.
+> Just install GMH Donation app from Google play store and use it to pay.  The activation code will be provided in the donation app which you can you use to activate Galaxy MaxHz on the device. In rare circumstances, the activation code may not be shown in the donation app. In this case, just use the Google Play Order Number as the activation code. It is the same as the activation code. 
 
 <a href='https://play.google.com/store/apps/details?id=com.tribalfs.gmh_donate&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='25%' height='25%' alt='Get it on Google Play'/></a>
 > Note: The price might be slightly higher due to the relatively higher tax imposed on play store.
+
 </details>
 
 
