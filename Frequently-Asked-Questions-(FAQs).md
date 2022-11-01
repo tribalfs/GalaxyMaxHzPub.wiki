@@ -1,4 +1,4 @@
-### 1. Why is it that we can't download this app in play store and how do we know it's safe? If I can't pay using Paypal, are there other payment options? Why it's a single device license? The app also prompts `This app was built for an older version of Android...` when opened (for first time).  
+### 1. Why is it that we can't download this app in play store and how do we know it's safe?  Why it's a single device license?  If I can't pay using Paypal, are there other payment options? The app also prompts `This app was built for an older version of Android...` when opened (for first time).  
 
 <details>
  <summary>Click to show</summary>
