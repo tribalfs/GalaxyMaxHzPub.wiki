@@ -142,7 +142,7 @@
 
 > Note: The CQHD+ resolution (as well as the system pre-defined resolutions) is applied by using the hidden android IWindowManager api (equivalent to "adb shell wm size .." command in adb). How the system or applications handle custom resolutions varies and not guaranteed and beyond control of GMH. Apps that strictly observed pre-defined system resolutions (i.e. using display modes) will not benefit on this.
 
-> **Caution!! It's highly discourage to use this tweak on OneUI4.*. CQHD causes displayed UI to shrink after reboot or long sleep that causes difficulty on entering the lockscreen**.
+> **Caution!! It's highly discourage to use this tweak on OneUI4+. CQHD causes displayed UI to shrink after reboot or long sleep that causes difficulty on entering the lockscreen**.
 
 </details>
 
