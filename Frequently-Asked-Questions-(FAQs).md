@@ -3,7 +3,7 @@
 <details>
  <summary>Click to show</summary>
 
-> This app targets older android sdk in order to set refresh rates without root requirement.  Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk.  This is the same reason why it prompts `This app was built for an older version of Android...` when opened for the first time. Just ignore it and click Ok. If OK button is not visible, just tap the blank space on the lowest portion of the dialog. It should show again.
+> This app targets older android sdk in order to set refresh rates without root requirement.  Unfortunately, play store doesn't anymore allow us to publish app targeting such older sdk.  This is the same reason why it prompts `This app was built for an older version of Android...` when opened for the first time. Just ignore it and click Ok. If OK button is not visible, just tap the blank space on the lowest portion of the dialog. It should not show again.
 >If you doubt if it's safe, you can scan it with any virus scanner like [virustotal](http://www.virustotal.com/), [metadefender](http://www.metadefender.opswat.com/), with Samsung's built-in threat scanner powered by McAfee or Google Play Protect scanner.
 
 > If google play protect will prompt during install that the app is built for older version of android and doesn't include the latest privacy protections, you can ignore it and proceed to the installation. For privacy related concern, please refer to [FAQ No. 3](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Frequently-Asked-Questions-%28FAQs%29/_edit#3-what-android-permissions-are-being-used-by-the-app--why-does-this-app-require-accessibility-service-permission--what-data-does-it-access).
