@@ -227,7 +227,7 @@
 >  **Update: `Per-app` settings feature is added to Galaxy MaxHz starting v8.0.0**
 </details>
 
-### 16. If I uninstall the app, will it restore the phone to its stock settings. The reboot.
+### 16. If I uninstall the app, will it restore the phone to its stock settings?
 
 <details>
  <summary>Click to show</summary>
