@@ -127,7 +127,7 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 <details>
  <summary>How?</summary>
 
-If you are using [LADB](https://play.google.com/store/apps/details?id=com.draco.ladb) app:
+If you are using a privileged android terminal emulator app:
  * Execute `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
 </details>
 
