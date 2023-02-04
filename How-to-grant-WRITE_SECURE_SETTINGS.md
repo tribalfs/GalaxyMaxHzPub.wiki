@@ -137,4 +137,4 @@ If you are using a privileged android terminal emulator app to execute adb comma
 
 ----------------------
 
-### [Check Galaxy MaxHz features here](https://github.com/tribalfs/GalaxyMaxHzPub/edit/main/README.md)
+### [Check Galaxy MaxHz features here](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/README.md)
