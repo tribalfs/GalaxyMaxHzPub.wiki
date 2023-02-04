@@ -135,4 +135,6 @@ If you are using a privileged android terminal emulator app to execute adb comma
 
 ### You don't have to repeat this process unless you completely uninstall the app and reinstall it.
 
+----------------------
 
+### [Check Galaxy MaxHz features here](https://github.com/tribalfs/GalaxyMaxHzPub/edit/main/README.md)
