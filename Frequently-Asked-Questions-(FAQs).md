@@ -30,7 +30,9 @@
 
 > If you purchased via Paypal, activation code email is sent immediately after you purchased. If it's not in your inbox, it may went to your spam folder. If you lost it, please send us your paypal email address or paypal receipt to retrieve your activation code.`
 
-> If you purchased via Google Play Store donation app, just use the GP Order Number sent to you by Google. It's the same as the activation code. If you lost the email, you can check your [GP purchase history](https://pay.google.com/gp/w/u/0/home/activity) to retrieve the Order Number (or transaction Id).
+> If you purchased via Google Play Store donation app, just use the GP Order Number* sent to you by Google . It's the same as the activation code. If you lost the email, you can check your [GP purchase history](https://pay.google.com/gp/w/u/0/home/activity) to retrieve the Order Number (or transaction Id).
+
+> *Format should be GPA.1234-1234-1234-12345 or GPA12341234123412345
 </details>
 
 ### 3. What android permissions are being used by the app?  Why does this app require Accessibility Service permission?  What data does it access?
@@ -260,3 +262,5 @@ public void setIsEnabled(boolean isEnabled) {
 
 >Important: The method is already blocked in OneUI5.0
 </details>
+
+
