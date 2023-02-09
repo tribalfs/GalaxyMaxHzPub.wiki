@@ -6,3 +6,9 @@ Please post your questions in the XDA forum thread dedicated for your device/mod
 ## Bug Reporting
 To report bugs, you can submit a [bug report form in Galaxy MaxHz public github](https://github.com/tribalfs/GalaxyMaxHzPub/issues/new?assignees=&labels=&template=bug_report.md&title=)
 . Please ensure to include all relevant details for us to have a better chance to reproduce the issue. Bug reports with incomplete details will not be prioritized or will be ignored.
+
+## [How to grant WRITE_SECURE_SETTINGS](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-grant-WRITE_SECURE_SETTINGS)
+
+## [Sharing outside XDA](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Sharing-Outside-XDA)
+
+## [Warranty](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Warranty)
