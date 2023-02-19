@@ -270,14 +270,14 @@ public void setIsEnabled(boolean isEnabled) {
 
 > What is `Doze mode`? 
 
-> It is a power-saving feature that reduces battery consumption by deferring apps\' background CPU and network activity when the device is idle and unplugged. Doze mode cycles between (1) the `actual doze` state and (2) the periodic and brief maintenance window.
+> It is a power-saving feature that reduces battery consumption by deferring apps\' background CPU and network activity when the device is idle and unplugged. Doze mode cycles between (1) the `actual doze` state and (2) the periodic and brief `maintenance window` (think of it as brief breaks).
 
-> What is Maintenance Window(MW)? 
+> What is `Maintenance Window`(MW)? 
 
 > It is a state in doze mode during which apps can complete pending works (network access, syncs, jobs, etc.), occurring after a certain interval. The MW interval doubles every new cycle. The longer the MW interval, the longer the device stays in the `actual doze` state, and the better the battery saving. 
 
 > Doze mode may cause notification delays on some apps depending on their configurations. It will not affect SMS, Google\'s Firebase Cloud Messaging (FCM) high-priority messages, and apps for which battery optimizations are disabled.</string>
-</details>
 
-> Device benefits quick-doze better mode on short idles than on very long idles. On the latter, it may not differ much as device even on stock configuration will definitely go into doze mode (after it performed few checks of apps pending works and confirmed that the device is setting idle for long), this is specially if you configured many apps to deep sleep.  What quick-doze mod does is it make the device go directly into doze mode without doing the device idle checks that can repetitively run for minutes to hours. With quick doze mode, device can go to doze mode after ~2 mins of turning off the display (even if the device is moving). Of course the maintenance interval you set will also matter.
+
+> Device benefits quick-doze mod better on short idles than on very long idles. On the latter, it may not differ much as device even on stock configuration will definitely go into doze mode (after it performed few checks of apps pending works and confirmed that the device is setting idle for long), this is specially if you configured many apps to deep sleep.  What quick-doze mod does is it make the device go directly into doze mode without doing the device idle checks that can repetitively run for minutes to hours. With quick doze mode, device can go to doze mode after ~2 mins of turning off the display (even if the device is moving). Of course the `maintenance window` interval you set will also matter.
 </details>
