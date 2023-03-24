@@ -60,7 +60,7 @@
 <details>
  <summary>Click to show</summary>
 
-> The app may or may not work depending on app's dependencies modified. Tweaks that modify the device model number will cause bugs on the app including the license verfication.
+> The app may or may not work depending on app's dependencies modified. Tweaks that modify the device model number will cause bugs on the app including the license verfication. Also don't restore app from backup (i.e. always fresh install) to avoid issues.
 
 </details>
 
