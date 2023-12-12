@@ -123,12 +123,11 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
 ----------------------
 
-### Alternative method
+### Alternative method (no PC needed)
 <details>
  <summary>How?</summary>
 
-If you are using a privileged android terminal emulator app to execute adb commands:
- * Execute `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
+ * You can install [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1), set it up and execute `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
 </details>
 
 ----------------------
