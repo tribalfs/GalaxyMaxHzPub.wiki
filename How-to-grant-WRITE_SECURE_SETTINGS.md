@@ -123,9 +123,10 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 
 ----------------------
 
-### Alternative method (no PC needed)
+ADB Procedures Without Using a PC:
+----------------------
 <details>
- <summary>How?</summary>
+
 
  * You can install [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1), set it up and execute `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
 </details>
