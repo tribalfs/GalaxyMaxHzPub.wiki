@@ -282,7 +282,7 @@ public void setIsEnabled(boolean isEnabled) {
 > Device benefits quick-doze mod better on short idles than on very long idles. On the latter, it may not differ much as device even on stock configuration will definitely go into doze mode (after it performed few checks of apps pending works and confirmed that the device is setting idle for long), this is specially if you configured many apps to deep sleep.  What quick-doze mod does is it make the device go directly into doze mode without doing the device idle checks that can repetitively run for minutes to hours. With quick doze mode, device can go to doze mode after ~2 mins of turning off the display (even if the device is moving). Of course the `maintenance window` interval you set will also matter.
 </details>
 
-### 17. My device was recently updated to OneUI6 and now I can't install GMH update and GMH settings don't stick.
+### 18. My device was recently updated to OneUI6 and now I can't install GMH update and GMH settings don't stick.
 
 <details>
 
