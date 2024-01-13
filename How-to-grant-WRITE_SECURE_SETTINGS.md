@@ -135,7 +135,10 @@ ADB Procedures Without Using a PC:
 
      `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
 
-* [VIDEO WALKTHROUGH](https://www.youtube.com/watch?v=gdPHB9ru238&t=84s) (Note: Replace the adb command in the video with the one provided above)
+* [VIDEO WALKTHROUGH](https://youtu.be/kXYnisKEVS0)
+
+    Note: Sometimes LADB needs few attempts in order to make it work. Rebooting the device maybe needed.
+
 </details>
 
 ----------------------
