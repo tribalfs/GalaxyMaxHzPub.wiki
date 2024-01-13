@@ -9,14 +9,6 @@
 
 ADB Procedures using a PC:
 ----------------------
-<details>
-
- <summary>VIDEO GUIDE</summary>
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=5lFPUqMC-Bc" target="_blank"><img src="http://img.youtube.com/vi/5lFPUqMC-Bc/0.jpg" 
-alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
-</details>
-
 #### 1. Enable developer mode in phone's settings
 
 <details>
@@ -122,6 +114,14 @@ alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
  >* Go to **Settings** > **Developer options**, scroll down a page and disable **USB debugging** option.
 
 #### That's it!**
+</details>
+
+<details>
+
+ <summary>VIDEO GUIDE</summary>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=5lFPUqMC-Bc" target="_blank"><img src="http://img.youtube.com/vi/5lFPUqMC-Bc/0.jpg" 
+alt="VIDEO GUIDE" width="240" height="180" border="10" /></a>
 </details>
 
 ----------------------
