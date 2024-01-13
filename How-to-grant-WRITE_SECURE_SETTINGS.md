@@ -131,7 +131,9 @@ ADB Procedures Without Using a PC:
 <details>
 
 
- * You can install [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1), follow its setup guide and execute `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
+ * You can install [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1), follow its setup guide and execute the following command:
+
+     `pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS`
 
 * [VIDEO WALKTHROUGH](https://www.youtube.com/watch?v=gdPHB9ru238&t=84s) (Note: Replace the adb command in the video with the one provided above)
 </details>
