@@ -137,7 +137,7 @@ ADB Procedures Without Using a PC:
 
 * [VIDEO WALKTHROUGH](https://youtu.be/kXYnisKEVS0)
 
-    Note: Sometimes LADB needs few attempts in order to make it work. Rebooting the device maybe needed.
+    Note: Setting up LADB sometimes requires few attempts to be successfully paired. Rebooting the device maybe needed.
 
 </details>
 
