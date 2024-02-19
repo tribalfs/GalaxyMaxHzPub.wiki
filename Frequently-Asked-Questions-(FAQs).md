@@ -100,7 +100,7 @@
 <details>
  <summary>Click to show</summary>
 
-> On certain low brightness conditions, some users may notice some slight flickers on the display when the refresh rate switches. This is a display calibration issue - dependent on how the manufacturer has finely tuned the gamma curves across the different refresh rates. Our eyes are more sensitive to it on darker environment. The level of brightness varies on how finely the manufacturer has calibrated the display.
+> On certain low brightness conditions, some users may notice some slight flickers on the display when the refresh rate switches. This is a display calibration issue - dependent on how the manufacturer has finely tuned the consistency of gamma curves across the different refresh rates. Our eyes are more sensitive to it on darker environment. The level of brightness varies on how finely the manufacturer has calibrated the display (panel technology is a major factor).
 
 > This is an issue that GMH can't solve directly. However, you can use GMH brightness threshold for adaptive mod as a workaround which will automatically pause the Adaptive mod when screen brightness falls below the set threshold.
 </details>
