@@ -147,4 +147,4 @@ ADB Procedures Without Using a PC:
 
 ----------------------
 
-### [Check Galaxy MaxHz features here](https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/README.md)
+### [Check Galaxy MaxHz features here](https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/README.md)
