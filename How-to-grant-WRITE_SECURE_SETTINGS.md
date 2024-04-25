@@ -16,7 +16,7 @@ ADB Procedures using a PC:
 
   > Go to **Settings** > **About phone** > **Software information_** and tap **Build number** multiple times until the developer mode is enabled.
 
-  > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/about_phone.jpg" width=40% height=40%> 
+  > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/about_phone.jpg" width=40% height=40%> 
 </details>
 
 
@@ -26,7 +26,7 @@ ADB Procedures using a PC:
   
  > Go to **Settings** > **Developer options** (can also be **Settings** > **System** > **Developer options** on older android versions), scroll down and find **USB debugging** option.
 
- > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging.jpg" width=40% height=40%> 
+ > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/usb_debugging.jpg" width=40% height=40%> 
 </details>
 
 
@@ -53,7 +53,7 @@ ADB Procedures using a PC:
 
  >  Type `cmd` in the address bar and press enter.  This will open Windows Command Prompt.
 
- > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/opening_cmd.png" width=70% height=70%>  
+ > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/opening_cmd.png" width=70% height=70%>  
 
 
 ##### For MacOS: Open up Terminal
@@ -74,13 +74,13 @@ ADB Procedures using a PC:
 
 >* Your phone will prompt **Allow USB debugging** if it's the first time being connected on USB debugging mode.  Tap **OK**.
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/usb_debugging_prompt.jpg" width=40% height=40%>  
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/usb_debugging_prompt.jpg" width=40% height=40%>  
 
 >* Check the connection by entering the following command followed by an enter. It should show your device ID if successfully connected.
 
 > ```adb devices```
  
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/adb_devices.png" width=55% height=55%/>
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/adb_devices.png" width=55% height=55%/>
  
 >For macOS:  ```./adb devices ```
  
@@ -98,7 +98,7 @@ ADB Procedures using a PC:
  
 > _Tip: Copy and paste above command for accuracy._
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/main/write_secure_settings.png" width=90% height=90%/>
+> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/write_secure_settings.png" width=90% height=90%/>
 
 > For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
 </details>
