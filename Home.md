@@ -9,6 +9,8 @@ To report bugs, you can submit a [bug report form in Galaxy MaxHz public github]
 
 ## [How to grant WRITE_SECURE_SETTINGS](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-grant-WRITE_SECURE_SETTINGS)
 
+## [How to install on OneUI6(Android 14) and above](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-install-on-OneUI6(Android-14)-and-above)
+
 ## [Sharing outside XDA](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Sharing-Outside-XDA)
 
 ## [Warranty](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/Warranty)
