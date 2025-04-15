@@ -292,7 +292,7 @@ public void setIsEnabled(boolean isEnabled) {
 
 <details>
 
-#### Check [INSTALLATION GUIDE FOR DEVICES WITH ONEUI6/ANDROID 14 AND ABOVE](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-install-on-OneUI6(Android-14)-and-above)
+>Check [INSTALLATION GUIDE FOR DEVICES WITH ONEUI6/ANDROID 14 AND ABOVE](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-install-on-OneUI6(Android-14)-and-above)
 
 </details>
 
@@ -300,11 +300,11 @@ public void setIsEnabled(boolean isEnabled) {
 
 <details>
 
-Important: You need to use a supported PD charger and cable like the Samsung 25W charger.
+>Important: You need to use a supported PD charger and cable like the Samsung 25W charger.
  
-Turn off the battery protection in device settings.
+>Turn off the battery protection in device settings.
 
-Then in GMH, set the maximum charge limit much higher than the current battery level and turn on only the pass-through mode (i.e. Pass-through mode only when max charge is reached is turned off). It will stop charging when using a supported charger. Notification will still continue to show as "Charging" and not "Charging stop to protect the battery".
+>Then in GMH, set the maximum charge limit much higher than the current battery level and turn on only the pass-through mode (i.e. Pass-through mode only when max charge is reached is turned off). It will stop charging when using a supported charger. Notification will still continue to show as "Charging" and not "Charging stop to protect the battery".
 
 </details>
 
