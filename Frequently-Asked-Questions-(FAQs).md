@@ -292,21 +292,19 @@ public void setIsEnabled(boolean isEnabled) {
 
 <details>
 
-### Installing/updating on OneUI6.0 (Android14)+:  
-Starting OneUI6.0, installing/updating the app requires doing  it via ADB using this command:
-`adb install --bypass-low-target-sdk-block [file path to the apk file]`  
-**Ensure file path matches the actual location and filename of the apk file.**
-e.g.:
-#### Using a PC:
-`adb install --bypass-low-target-sdk-block "C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk"`, with the apk file located at
-C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk.    If you have no ADB setup yet, check [steps 1-6 in this guide](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-grant-WRITE_SECURE_SETTINGS)
-
-#### Without using a PC:
- `adb install --bypass-low-target-sdk-block /sdcard/galaxy_max_hz_v8.1.apk`, with the apk located in the root of your device internal storage.  You can install [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1) and follow its setup guide to enter _adb shell_. Move the downloaded gmh apk file to the root of your device internal storage and execute the above provided ADB command. [Video walkthrough](https://youtu.be/uWhj_q_YWDk)
-
-#### Allow restricted settings
-You also need to "Allow restricted settings" to the app. Otherwise, some Galaxy MaxHz settings won't stick.
-Open Settings > Apps  > Galaxy MaxHz > Click top right menu  and Allow restricted settings.
-Menu will be hidden once done. If you haven't done it yet but the menu is not shown, go to Settings > Accessibility and turn on > Galaxy MaxHz. It should show a prompt that you have to allow restricted settings first.  Then check again if the menu is already shown.
+#### Check [INSTALLATION GUIDE FOR DEVICES WITH ONEUI6/ANDROID 14 AND ABOVE](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-install-on-OneUI6(Android-14)-and-above)
 
 </details>
+
+### 20. How to check if pass-through charging works on my device.
+
+<details>
+
+Important: You need to use a supported PD charger and cable like the Samsung 25W charger.
+ 
+Turn off the battery protection in device settings.
+
+Then in GMH, set the maximum charge limit much higher than the current battery level and turn on only the pass-through mode (i.e. Pass-through mode only when max charge is reached is turned off). It will stop charging when using a supported charger. Notification will still continue to show as "Charging" and not "Charging stop to protect the battery".
+
+</details>
+
