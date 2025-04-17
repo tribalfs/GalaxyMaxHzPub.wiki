@@ -16,7 +16,8 @@ ADB Procedures using a PC:
 
   > Go to **Settings** > **About phone** > **Software information_** and tap **Build number** multiple times until the developer mode is enabled.
 
-  > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/about_phone.jpg" width=40% height=40%> 
+  > <img src="https://github.com/user-attachments/assets/85814f36-f2cc-48c4-8c01-ce9d9aadb439" width=40% height=40%> 
+
 </details>
 
 
@@ -26,7 +27,8 @@ ADB Procedures using a PC:
   
  > Go to **Settings** > **Developer options** (can also be **Settings** > **System** > **Developer options** on older android versions), scroll down and find **USB debugging** option.
 
- > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/usb_debugging.jpg" width=40% height=40%> 
+ > <img src="https://github.com/user-attachments/assets/42c91f13-8a02-43c1-b91d-19554691f4ff" width=40% height=40%> 
+
 </details>
 
 
@@ -53,8 +55,7 @@ ADB Procedures using a PC:
 
  >  Type `cmd` in the address bar and press enter.  This will open Windows Command Prompt.
 
- > <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/opening_cmd.png" width=70% height=70%>  
-
+ > <img src="https://github.com/user-attachments/assets/a9fe7823-f8d9-48da-812f-a38e8869b2d8" width=70% height=70%>  
 
 ##### For MacOS: Open up Terminal
 
@@ -74,14 +75,14 @@ ADB Procedures using a PC:
 
 >* Your phone will prompt **Allow USB debugging** if it's the first time being connected on USB debugging mode.  Tap **OK**.
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/usb_debugging_prompt.jpg" width=40% height=40%>  
+> <img src="https://github.com/user-attachments/assets/85121786-68d5-46f5-b9ac-cb15cbe222ac" width=40% height=40%>  
 
 >* Check the connection by entering the following command followed by an enter. It should show your device ID if successfully connected.
 
 > ```adb devices```
  
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/adb_devices.png" width=55% height=55%/>
- 
+> <img src="https://github.com/user-attachments/assets/de66390d-12b7-4a7c-a7db-853049db5603" width=55% height=55%/>
+
 >For macOS:  ```./adb devices ```
  
  > If your device fails to connect to your computer, try connecting it a different USB port and/or using a different USB data cable. If still not connecting, your computer is possibly missing the USB driver for your phone. Check [here to download OEM USB drivers](https://developer.android.com/studio/run/oem-usb#Drivers). Once installed, reboot your PC and redo step no. 6. 
@@ -98,7 +99,7 @@ ADB Procedures using a PC:
  
 > _Tip: Copy and paste above command for accuracy._
 
-> <img src="https://github.com/tribalfs/GalaxyMaxHzPub/blob/master/write_secure_settings.png" width=90% height=90%/>
+> <img src="https://github.com/user-attachments/assets/4b77620a-8e97-42a8-93ce-37cebb6bf91b" width=90% height=90%/>
 
 > For macOS: ```./adb shell pm grant com.tribalfs.gmh android.permission.WRITE_SECURE_SETTINGS ```
 </details>
