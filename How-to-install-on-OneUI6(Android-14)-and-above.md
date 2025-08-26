@@ -16,7 +16,7 @@ with the apk file located at C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk.
 If you have no ADB tool setup yet, follow steps 1 to 6 of [How to grant WRITE_SECURE_SETTINGS](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-grant-WRITE_SECURE_SETTINGS), which you will also need to do after installing the app.
 
 ## Without using a PC:
-#### Option 1: You may install and use [Install with Options](https://github.com/zacharee/InstallWithOptions) app - with _Bypass Low Target SDK block_ option enabled - to install Galaxy MaxHz.
+#### Option 1: You may install and use [Install with Options](https://github.com/zacharee/InstallWithOptions/releases) app - with _Bypass Low Target SDK block_ option enabled - to install Galaxy MaxHz.
 
 #### Option 2: Using [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1) to execute
  
