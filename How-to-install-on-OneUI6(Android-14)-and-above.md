@@ -7,7 +7,9 @@ Execute the adb command
 
 Example:
 
-`adb install --bypass-low-target-sdk-block "C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk"`, with the apk file located at C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk.  
+`adb install --bypass-low-target-sdk-block "C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk"`
+
+with the apk file located at C:\Users\tribalfs\Downloads\galaxy_max_hz_v8.1.apk.  
 
 If you have no ADB tool setup yet, follow steps 1-6 of [How to grant WRITE_SECURE_SETTINGS](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-grant-WRITE_SECURE_SETTINGS) which you will also need to do after installing the app.
 
@@ -16,9 +18,9 @@ If you have no ADB tool setup yet, follow steps 1-6 of [How to grant WRITE_SECUR
 
 ##### Option 2: Using [LADB](https://github.com/tribalfs/LADB/releases/tag/v2.3.1) to execute
  
- `adb install --bypass-low-target-sdk-block /sdcard/galaxy_max_hz_v8.1.apk`, 
+ `adb install --bypass-low-target-sdk-block /sdcard/galaxy_max_hz_v8.1.apk`
 
-with the apk located in the root of your device internal storage. You have to follow LADB's setup guide to enter $`\textcolor{green}{\text{adb shell}}`$ (not $`\textcolor{red}{\text{non-adb shell}}`$). Move the downloaded gmh apk file to the root of your device internal storage and execute the above provided ADB command. [Video walkthrough](https://youtu.be/uWhj_q_YWDk). Setting up LADB will sometimes require a few attempts to be make it pair successfully. Rebooting the device maybe needed.
+with the apk located in the root of your device internal storage. You have to follow LADB's setup guide to enter $`\textcolor{green}{\text{adb shell}}`$ (not $`\textcolor{red}{\text{non-adb shell}}`$). Move the downloaded gmh apk file to the root of your device internal storage and execute the above provided ADB command. Setting up LADB will sometimes require a few attempts to be make it pair successfully. Rebooting the device maybe needed. [Video walkthrough](https://youtu.be/uWhj_q_YWDk)
 
 
 #### Google play protect warning when installing
