@@ -26,6 +26,7 @@ with the apk located in the root of your device internal storage. You have to fo
 Move the downloaded gmh apk file to the root of your device internal storage and execute the above provided ADB command. 
 Setting up LADB will sometimes require a few attempts to be make it pair successfully. Rebooting the device maybe needed. [Video walkthrough](https://youtu.be/uWhj_q_YWDk)
 
+### If the installation fails, temporarily disable Autoblocker if it’s enabled. You may also need to temporarily turn off the Play Protect settings in the Google Play Store app.
 
 ### Google play protect warning when installing
 
