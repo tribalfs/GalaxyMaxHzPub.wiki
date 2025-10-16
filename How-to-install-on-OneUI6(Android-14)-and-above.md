@@ -24,7 +24,7 @@ If you have no ADB tool setup yet, follow steps 1 to 6 of [How to grant WRITE_SE
 
 with the apk located in the root of your device internal storage. You have to follow LADB's setup guide to enter **`adb shell`** (not **`non-adb shell`**). 
 Move the downloaded gmh apk file to the root of your device internal storage and execute the above provided ADB command. 
-Setting up LADB will sometimes require a few attempts to be make it pair successfully. Rebooting the device maybe needed. [Video walkthrough](https://youtu.be/uWhj_q_YWDk)
+Setting up LADB will sometimes require a few attempts to be make it pair successfully. Rebooting the device maybe needed. 
 
 ### If the installation fails, temporarily disable Autoblocker if it’s enabled. You may also need to temporarily turn off the Play Protect settings in the Google Play Store app.
 
