@@ -132,7 +132,7 @@
 
 > The Refresh rate monitor in GMH is implemented using the official API provided by android by registering a [DisplayManager.DisplayListener](https://developer.android.com/reference/android/hardware/display/DisplayManager#registerDisplayListener(android.hardware.display.DisplayManager.DisplayListener,%20android.os.Handler)) to listen from [DisplayListener.onDisplayChanged](https://developer.android.com/reference/android/hardware/display/DisplayManager.DisplayListener#onDisplayChanged(int)) callback and outputting the refresh rate queried via [Display.getRefreshRate](https://developer.android.com/reference/android/view/Display#getRefreshRate()) as described in this [article](https://android-developers.googleblog.com/2020/04/high-refresh-rate-rendering-on-android.html#fnref2). 
 
-> Why does the switching down timing differs from the what is shown in Show refresh rate in dev option in my Samsung phone?  We don't know yet. This is an inconsistency issue of the API being used which we do not found any documentation addressing this.   Both were used to be consistent in Android 11. 
+> Why does the switching down timing differs from the what is shown in Show refresh rate in dev option in my Samsung phone?  We don't know.  
 </details>
 
 ### 12. I can't see CQHD+(custom QHD) resolution option on my Note20 Ultra or S20 series device?
@@ -193,13 +193,9 @@
 
 > Creating the Tasks (the actions to perform) 
 
-> * Tap the (+) button inside Tasker's TASKS tab and give it a name. Inside the Task Edit window, add GMH Action by clicking (+) button > Plugin > Galaxy Max Hz.
+> * Tap the (+) button inside Tasker's TASKS tab and give it a name. Inside the Task Edit window, add GMH Action by clicking (+) button > Plugin > Galaxy Max Hz > Select the specific action you want to use.
 
-> * Inside Action Edit window, expand the configuration section to see the tasker settings/variables used by GMH. Take note of them.
-
-> * Go back to Task Edit window and set a value to each of the variable that you want to use by clicking (+) button > Variables >Variable Set > enter the variable name and a corresponding valid value.
-
-> * After adding all the variable set actions you need, move the GMH action to the last row (i.e. after all the variable set actions). Tip: Tap, hold and drag to re-order.
+> * Inside Action Edit window, expand the configuration section to configure the action.
 
 > * Test the task you created by clicking the ▶️ button at the bottom.
 
@@ -210,25 +206,8 @@
 > * Tap the (+) button found inside Tasker's PROFILES tab to create a profile. You can select different types of profile including application-opened triggers and event triggers.
 > This will not be explained in details here - just explore it.
 
-> * Once you created a profile, it will prompt you to link it to the task that you created in step 1.~~
+> * Once you created a profile, it will prompt you to link it to the task that you created in step 1.
 
-> ~~How to assign different refresh rate or refresh rate mode to different apps.~~
-> ~~If you want to override the default behavior for certain apps, just create an Application-Activity Profile(Trigger) for each of the apps that you want in Tasker's Profile tab~~
-
-> ~~Following step 1 above, create one or more tasks for each set of GMH configurations that you want to apply including a task for your default set of GMH configuration.~~
-
-> ~~After creating the needed tasks, go to the PROFILES tab > Tap the (+) button > Application > Select the application(s) that you want to trigger the task (GMH configurations) that you created*** > Select Activity button at the bottom > Hit the back button.~~
-
-> ~~It will then prompt you to link a task - select the task that you want to apply for the selected application(s). After that, long-pressed the linked task > select Add Exit Task > select the task for your default GMH configuration.~~
-
-> ~~That's it. Repeat the same procedures for a different app or set of apps that you want to apply different GMH configurations.~~
-
- <img src="https://play-lh.googleusercontent.com/jGky_x43S-Tf8A2UruPWoeiVh3kHJbte_foM_4tIr9KIcXpjZkjmVmD3XBWbkOfAXus" width=200 height=140>
- <img src="https://play-lh.googleusercontent.com/S9dhlTOF3URDqz6tSAy8SW6pn8maXZNYlwUQ4xURrqRP7ABHKn0egRlDwNyNFfwG9CA" width=200 height=140>
-<img src="https://play-lh.googleusercontent.com/Yz-KBG-rd9sdnRmOviv4-xjFtBnmq_WLYBWZ8oHDwQNC28EU2Tjfb5WoJs4egDYtvs4" width=200 height=140>
-
-
->  **Update: `Per-app` settings feature is added to Galaxy MaxHz starting v8.0.0**
 </details>
 
 ### 16. If I uninstall the app, will it restore the phone to its stock settings?
@@ -236,7 +215,7 @@
 <details>
  <summary>Click to show</summary>
 
-> Yes, just set the max hz and min hz back to the default values and disable all screen off mods before uninstalling. 
+> Yes, simply go to Galaxy MaxHz Settings > Reset mods before uninstalling. 
 
 </details>
 
@@ -292,7 +271,7 @@ public void setIsEnabled(boolean isEnabled) {
 
 <details>
 
->Check [INSTALLATION GUIDE FOR DEVICES WITH ONEUI6/ANDROID 14 AND ABOVE](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-install-on-OneUI6(Android-14)-and-above)
+>Check [INSTALLATION GUIDE FOR DEVICES WITH ONEUI6/ANDROID 14 OR HIGHER](https://github.com/tribalfs/GalaxyMaxHzPub/wiki/How-to-install-on-OneUI6(Android-14)-and-above)
 
 </details>
 
