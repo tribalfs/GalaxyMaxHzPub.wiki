@@ -1,4 +1,4 @@
-# Starting OneUI6.0 (Android14), installing/updating the app requires doing  it using ADB or an advanced apk installer. 
+### Starting OneUI6.0 (Android14), installing/updating the app requires doing  it using ADB or an advanced apk installer. 
 
 ## Using a PC:
 
